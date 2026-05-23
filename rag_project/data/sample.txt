@@ -1,0 +1,29 @@
+Introduction to Machine Learning
+
+Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. It focuses on building systems that improve their performance on tasks through experience.
+
+Types of Machine Learning:
+
+1. Supervised Learning - The model is trained on labeled data. Examples include linear regression, decision trees, and neural networks used for classification and regression tasks.
+
+2. Unsupervised Learning - The model finds patterns in unlabeled data. Examples include clustering algorithms like K-means and dimensionality reduction methods like PCA.
+
+3. Reinforcement Learning - An agent learns by interacting with an environment and receiving rewards or penalties. Used in robotics, game playing (like AlphaGo), and autonomous systems.
+
+Deep Learning:
+Deep learning uses neural networks with multiple layers (deep neural networks) to model complex patterns. It has revolutionized computer vision, natural language processing, and speech recognition.
+
+Popular frameworks include TensorFlow, PyTorch, and Keras.
+
+Applications of Machine Learning:
+- Healthcare: Disease diagnosis, drug discovery
+- Finance: Fraud detection, algorithmic trading
+- Transportation: Self-driving cars, route optimization
+- Entertainment: Recommendation systems (Netflix, Spotify)
+- Natural Language Processing: Chatbots, translation, sentiment analysis
+
+The RAG (Retrieval-Augmented Generation) paradigm combines retrieval-based and generative approaches. It first retrieves relevant documents from a knowledge base using semantic search, then uses a language model to generate responses grounded in those documents.
+
+Vector databases like ChromaDB and FAISS store embeddings for efficient similarity search. ChromaDB is developer-friendly with a simple Python API. FAISS (by Facebook) is highly optimized for large-scale similarity search.
+
+Ollama enables running LLMs locally. Models like LLaMA 3.2 and nomic-embed-text can be pulled and run entirely on your machine without internet access during inference.
